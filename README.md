@@ -1,4 +1,4 @@
-# ShopSphere - E-Commerce Platform
+# ShopSphere - E-Commerce Shopping Platform
 
 A modern, full-stack e-commerce platform built with microservices architecture using React, Node.js, Express, MongoDB, and Docker. This platform provides a complete online shopping experience with admin management capabilities.
 
@@ -467,5 +467,6 @@ For support and questions:
 - **v1.2.0** - Added Docker support and improved architecture
 
 ---
+
 
 **Built with  using React, Node.js, Express, MongoDB, and Docker**
